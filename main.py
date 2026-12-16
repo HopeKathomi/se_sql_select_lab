@@ -68,7 +68,7 @@ order_details = pd.read_sql("""
 
 # STEP 8: Calculate total price
 sum_total_price = pd.read_sql("""
-    SELECT ROUND(priceEach * quantityOrdered, 2) AS total_price
+    SELECT priceEach * quantityOrdered AS total_price
     FROM orderDetails
 """, conn).sum()
 
