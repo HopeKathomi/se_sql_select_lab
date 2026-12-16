@@ -70,7 +70,7 @@ order_details = pd.read_sql("""
 sum_total_price = pd.read_sql("""
     SELECT ROUND(priceEach * quantityOrdered, 2) AS total_price
     FROM orderDetails
-""", conn)["total_price"].sum()
+""", conn).sum()
 
 
 # STEP 9: Extract day, month and year
