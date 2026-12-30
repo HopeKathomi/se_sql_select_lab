@@ -72,6 +72,8 @@ sum_total_price = pd.read_sql("""
     FROM orderDetails
 """, conn)
 
+sum_total_price = sum_total_price["total_price"].iloc[0]
+
 
 # STEP 9: Extract day, month and year
 df_day_month_year = pd.read_sql("""
